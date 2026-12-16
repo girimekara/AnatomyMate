@@ -1,0 +1,756 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld muscles": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 筋"
+          }
+        }
+      }
+    },
+    "%lld of %lld learned": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld 学習済み"
+          }
+        }
+      }
+    },
+    "%lld/%lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld/%lld"
+          }
+        }
+      }
+    },
+    "About the data": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データについて"
+          }
+        }
+      }
+    },
+    "Action": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作用"
+          }
+        }
+      }
+    },
+    "Add to Favorites": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りに追加"
+          }
+        }
+      }
+    },
+    "All 72 muscles in all six regions (free plan: 28)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全6部位・全72筋（無料プランは28筋）"
+          }
+        }
+      }
+    },
+    "All regions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部位"
+          }
+        }
+      }
+    },
+    "All regions is a Pro feature.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部位はPro機能です。"
+          }
+        }
+      }
+    },
+    "AnatomyMate Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AnatomyMate Pro"
+          }
+        }
+      }
+    },
+    "AnatomyMate covers 72 major muscles students actually learn, with origin, insertion, action, and innervation in English and Japanese. The region illustrations are AI-generated visual aids to help you picture each area; the text data is the reference.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AnatomyMateは、学生が実際に覚える主要72筋の起始・停止・作用・支配神経を英語と日本語で収録しています。部位のイラストはイメージをつかむためのAI生成の補助図で、正確な情報はテキストデータが基準です。"
+          }
+        }
+      }
+    },
+    "Categories": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カテゴリ"
+          }
+        }
+      }
+    },
+    "Choose the language for the interface and muscle data. Search always works in both languages.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面と筋肉データの表示言語を選べます。検索はどちらの言語でも使えます。"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "Everything in Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proの全機能"
+          }
+        }
+      }
+    },
+    "Everything is stored on this device. No account, no server, no ads.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データはすべてこの端末内に保存されます。アカウントもサーバも広告もありません。"
+          }
+        }
+      }
+    },
+    "Favorites": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入り"
+          }
+        }
+      }
+    },
+    "Favorites and progress across every region": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部位のお気に入りと学習進捗"
+          }
+        }
+      }
+    },
+    "Forearm & Hand": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前腕・手"
+          }
+        }
+      }
+    },
+    "Free and Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料とPro"
+          }
+        }
+      }
+    },
+    "Free plan: one category at a time. Pro combines categories into one quiz.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料プランは1カテゴリずつ。Proではカテゴリを組み合わせて出題できます。"
+          }
+        }
+      }
+    },
+    "Free regions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料部位"
+          }
+        }
+      }
+    },
+    "Free: Shoulder & Arm and Hip & Thigh (28 muscles) with full detail, pronunciation, search, and quizzes on those regions. Pro unlocks all 72 muscles and mixed-category quizzes with one payment — no subscription.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料：肩・腕と股関節・大腿（28筋）の全詳細、発音、検索、その部位のクイズ。Proは買い切りで全72筋とカテゴリ混合クイズをアンロックします。サブスクリプションはありません。"
+          }
+        }
+      }
+    },
+    "Head & Neck": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "頭頸部"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプ"
+          }
+        }
+      }
+    },
+    "Hip & Thigh": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "股関節・大腿"
+          }
+        }
+      }
+    },
+    "How to study": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "学習の進め方"
+          }
+        }
+      }
+    },
+    "Innervation": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支配神経"
+          }
+        }
+      }
+    },
+    "Insertion": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語"
+          }
+        }
+      }
+    },
+    "Learned": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "学習済み"
+          }
+        }
+      }
+    },
+    "Leg & Foot": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下腿・足"
+          }
+        }
+      }
+    },
+    "Listen": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発音を聞く"
+          }
+        }
+      }
+    },
+    "Mark as Learned": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "学習済みにする"
+          }
+        }
+      }
+    },
+    "Mixed-category quizzes: action, origin, insertion, name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カテゴリ混合クイズ：作用・起始・停止・名前"
+          }
+        }
+      }
+    },
+    "Muscle name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筋肉名"
+          }
+        }
+      }
+    },
+    "Muscles": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筋肉"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次へ"
+          }
+        }
+      }
+    },
+    "No favorites yet": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りはまだありません"
+          }
+        }
+      }
+    },
+    "No muscles found": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筋肉が見つかりません"
+          }
+        }
+      }
+    },
+    "One-time purchase. No subscription, ever.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "買い切りです。サブスクリプションはありません。"
+          }
+        }
+      }
+    },
+    "Origin": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起始"
+          }
+        }
+      }
+    },
+    "Perfect score. Well done!": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全問正解です。お見事！"
+          }
+        }
+      }
+    },
+    "Pick a region, open a muscle, and learn its origin, insertion, action, and innervation. Star the muscles on your exam list, mark each one learned, then test yourself in the Quiz tab.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部位を選んで筋肉を開き、起始・停止・作用・支配神経を覚えましょう。試験範囲の筋肉に星を付け、覚えたら学習済みにして、クイズタブで確認できます。"
+          }
+        }
+      }
+    },
+    "Play Again": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度"
+          }
+        }
+      }
+    },
+    "Playing": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再生中"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Pro is unlocked. Thank you!": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proはアンロック済みです。ありがとうございます！"
+          }
+        }
+      }
+    },
+    "Pronunciation": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発音"
+          }
+        }
+      }
+    },
+    "Pronunciation uses your device's built-in voice, so it always works — offline, with no audio files to break. It plays even when the silent switch is on. Tap again to stop.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発音は端末内蔵の音声で読み上げるため、オフラインでも必ず再生できます。壊れる音声ファイルはありません。消音スイッチがオンでも聞こえます。もう一度タップすると止まります。"
+          }
+        }
+      }
+    },
+    "Pronunciation, search, and two full regions stay free forever. Pro unlocks the rest with one payment.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発音・検索・2部位の全詳細はずっと無料です。Proは一度の支払いで残りをアンロックします。"
+          }
+        }
+      }
+    },
+    "Question %lld of %lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題 %lld / %lld"
+          }
+        }
+      }
+    },
+    "Quiz": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クイズ"
+          }
+        }
+      }
+    },
+    "Regions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部位"
+          }
+        }
+      }
+    },
+    "Remove from Favorites": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りから外す"
+          }
+        }
+      }
+    },
+    "Restore Purchase": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "購入を復元"
+          }
+        }
+      }
+    },
+    "Review the muscles below, then try again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下の筋肉を復習して、もう一度挑戦しましょう。"
+          }
+        }
+      }
+    },
+    "Review these muscles": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "復習する筋肉"
+          }
+        }
+      }
+    },
+    "Scope": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出題範囲"
+          }
+        }
+      }
+    },
+    "Score: %lld / %lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スコア: %lld / %lld"
+          }
+        }
+      }
+    },
+    "Search muscles": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筋肉を検索"
+          }
+        }
+      }
+    },
+    "Search works in English and Japanese, across all 72 muscles.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索は英語・日本語の両方で、全72筋から探せます。"
+          }
+        }
+      }
+    },
+    "See Results": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果を見る"
+          }
+        }
+      }
+    },
+    "Shoulder & Arm": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "肩・腕"
+          }
+        }
+      }
+    },
+    "Start Quiz": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クイズ開始"
+          }
+        }
+      }
+    },
+    "Study progress": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "学習の進捗"
+          }
+        }
+      }
+    },
+    "Tap the star on any muscle to build your study list.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筋肉の星をタップして学習リストを作りましょう。"
+          }
+        }
+      }
+    },
+    "The Pro product is not available yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro商品はまだ利用できません。"
+          }
+        }
+      }
+    },
+    "Trunk & Back": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "体幹・背部"
+          }
+        }
+      }
+    },
+    "Try a different spelling, in English or Japanese.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英語または日本語で、別の表記を試してください。"
+          }
+        }
+      }
+    },
+    "Unlock Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proをアンロック"
+          }
+        }
+      }
+    },
+    "Where does %@ insert?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ の停止はどこですか？"
+          }
+        }
+      }
+    },
+    "Where does %@ originate?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ の起始はどこですか？"
+          }
+        }
+      }
+    },
+    "Which action does %@ perform?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ の作用はどれですか？"
+          }
+        }
+      }
+    },
+    "Which muscle performs this action?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この作用を行う筋肉はどれですか？"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
